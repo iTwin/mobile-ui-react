@@ -48,6 +48,7 @@
     "@itwin/imodel-components-react": "5.38.1",
     "@itwin/itwinui-icons-react": "^2.10.0",
     "@itwin/mobile-sdk-core": "0.32.11",
+    "@itwin/mobile-sdk-messaging": "0.32.11",
     "@itwin/presentation-common": "5.16.1",
     "@itwin/presentation-frontend": "5.16.1",
     "@itwin/webgl-compatibility": "5.16.1",
